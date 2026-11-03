@@ -1,0 +1,5 @@
+# AI context exclusions (same format as .gitignore)
+private/
+archive/
+.local/
+.env
