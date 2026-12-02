@@ -11,6 +11,8 @@
 - **Framework**: none, plain library (Kotlin stdlib only)
 - **Build**: Maven
 - **Testing**: JUnit 5 through `kotlin-test-junit5`
+- **Coverage**: JaCoCo report on `verify` (`target/site/jacoco/`), analysed by SonarCloud
+  (`alkaphreak_hypersleep`) in CI on `main` and same-repo PRs (`SONAR_TOKEN` secret)
 
 _Reference full preferences: `llm/shared/development-preferences.md` in Marstech-Configs._
 
@@ -49,6 +51,7 @@ Respect `.aiignore`. Never auto-scan `private/`, `archive/`, `.local/`.
 
 - Always use **absolute paths**; shell is zsh on macOS
 - Build and test: `mvn -B verify -f /Users/marstechadmin/IdeaProjects/hypersleep/pom.xml`
+  (coverage summary: `target/site/jacoco/jacoco.csv`)
 - No AI attribution in commits or PRs (no `Co-Authored-By` trailer, no "Generated with" line)
 
 ---
@@ -57,6 +60,7 @@ Respect `.aiignore`. Never auto-scan `private/`, `archive/`, `.local/`.
 
 - **YouTrack**: `https://marstech.myjetbrains.com/youtrack`, project MLS
 - **GitHub**: `https://github.com/alkaphreak/hypersleep` (public)
+- **SonarCloud**: `https://sonarcloud.io/project/overview?id=alkaphreak_hypersleep`
 
 ---
 

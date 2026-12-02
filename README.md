@@ -1,5 +1,8 @@
 # Hypersleep
 
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=alkaphreak_hypersleep&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=alkaphreak_hypersleep)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=alkaphreak_hypersleep&metric=coverage)](https://sonarcloud.io/summary/new_code?id=alkaphreak_hypersleep)
+
 Kotlin extensions for `java.time.LocalDate` that skip the days nobody works, like a crew in
 hypersleep: working days with custom days off and public holidays, and month or week slicing of
 a date range.
