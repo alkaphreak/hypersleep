@@ -7,7 +7,7 @@
 
 ## Stack
 
-- **Language**: Kotlin 2.4 / Java 25 (Eclipse Temurin)
+- **Language**: Kotlin 2.5 / Java 25 (Eclipse Temurin)
 - **Framework**: none, plain library (Kotlin stdlib only)
 - **Build**: Maven
 - **Testing**: JUnit 5 through `kotlin-test-junit5`
