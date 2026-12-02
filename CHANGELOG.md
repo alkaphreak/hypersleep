@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- JaCoCo coverage report on `verify` and SonarCloud analysis in CI (MLS-290)
+
 ### Changed
 
 - Compiled with Kotlin 2.5.0: consumers need Kotlin 2.4+ and get kotlin-stdlib 2.5.0 (MLS-288)

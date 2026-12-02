@@ -10,11 +10,19 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '25'
           cache: maven
       - run: mvn -B verify
+      # Fork PRs get no secrets: the analysis is skipped there
+      - name: SonarCloud analysis
+        if: env.SONAR_TOKEN != ''
+        run: mvn -B sonar:sonar
